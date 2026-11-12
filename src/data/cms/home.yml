@@ -431,6 +431,10 @@ footprint:
         latitude: 6.5244
         longitude: 3.3792
         size: 0.04
+      - name: kazakhstan
+        latitude: 51.1302
+        longitude: 71.2866
+        size: 0.04
 clients:
   sectionId: clients
   heading: Some of our valuable Clients
